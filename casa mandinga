@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa Mandinga | Restaurante en Mar del Plata</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#111;
+color:white;
+}
+
+header{
+background:url("https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1600&q=80") center/cover;
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+header h1{
+font-size:60px;
+margin:0;
+letter-spacing:3px;
+}
+
+header p{
+font-size:22px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:15px 30px;
+background:#b68b3f;
+color:white;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+}
+
+.section{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+font-size:35px;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1c1c1c;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:10px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.map{
+width:100%;
+height:400px;
+border:0;
+}
+
+footer{
+background:black;
+text-align:center;
+padding:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>CASA MANDINGA</h1>
+<p>Parrilla & Restaurante Premium en Mar del Plata</p>
+<a class="btn" href="https://wa.me/542233049683">Reservar por WhatsApp</a>
+</header>
+
+<section class="section">
+<h2>Sobre Nosotros</h2>
+<p>
+Casa Mandinga ofrece una experiencia gastronómica única en Mar del Plata.
+Especialistas en carnes premium a la parrilla, vinos seleccionados y cocina
+argentina contemporánea en un ambiente elegante y cálido.
+</p>
+</section>
+
+<section class="section">
+<h2>Especialidades</h2>
+
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=80" width="100%">
+<h3>Cortes Premium</h3>
+<p>Ojo de bife, bife de chorizo y carnes seleccionadas a la parrilla.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" width="100%">
+<h3>Entradas Gourmet</h3>
+<p>Provoleta, empanadas caseras y tapas especiales.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1514361892635-e9558d8a29c3?auto=format&fit=crop&w=800&q=80" width="100%">
+<h3>Carta de Vinos</h3>
+<p>Selección de vinos argentinos de las mejores bodegas.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80" width="100%">
+<h3>Postres Artesanales</h3>
+<p>Flan casero, volcán de chocolate y postres especiales.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Galería</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1604908176997-4316c288032e?auto=format&fit=crop&w=800&q=80">
+<img src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=800&q=80">
+</div>
+
+</section>
+
+<section class="section">
+<h2>Ubicación</h2>
+
+<iframe class="map"
+src="https://maps.google.com/maps?q=Carlos%20Pellegrini%202699%20Mar%20del%20Plata&t=&z=15&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+<p style="text-align:center;margin-top:20px;">
+Carlos Pellegrini 2699, Mar del Plata, Buenos Aires
+</p>
+
+</section>
+
+<section class="section">
+<h2>Reservas</h2>
+
+<p style="text-align:center;">
+Reservá tu mesa y disfrutá de una experiencia gastronómica única.
+</p>
+
+<div style="text-align:center;">
+<a class="btn" href="https://wa.me/542233049683">
+Reservar mesa
+</a>
+</div>
+
+</section>
+
+<footer>
+
+<p>Casa Mandinga</p>
+<p>Carlos Pellegrini 2699, Mar del Plata</p>
+<p>© 2026</p>
+
+</footer>
+
+</body>
+</html>
